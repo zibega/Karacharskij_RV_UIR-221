@@ -1,0 +1,26 @@
+{
+  "name": "СКУД-ЭКСПЕРТ РБ",
+  "short_name": "СКУД-ЭКСПЕРТ РБ",
+  "description": "Сервис подбора оборудования для СКУД",
+  "dir": "auto",
+  "lang": "ru-RU",
+  "display": "standalone",
+  "orientation": "any",
+  "start_url": "/",
+  "background_color": "#fff",
+  "theme_color": "#fff",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

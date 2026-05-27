@@ -1,0 +1,13 @@
+﻿body {
+  margin: 0;
+  padding: 0;
+  background-color: #F0F4F8;        
+  font-family: 'Roboto', sans-serif;
+  -webkit-print-color-adjust: exact;
+}
+@media print {
+  header, .no-print, .MuiButton-root, .MuiIconButton-root, .MuiInputBase-root { display: none !important; }
+  body { background-color: #fff !important; }
+  .MuiContainer-root { max-width: 100% !important; width: 100% !important; }
+  .MuiPaper-root { box-shadow: none !important; border: 1px solid #eee !important; }
+}
